@@ -11,6 +11,7 @@ const OUT = path.join(root, 'assets/img');
 const alts = Object.fromEntries((await fs.readFile(path.join(root, 'scripts/alts.txt'), 'utf8'))
   .trim().split('\n').map((l) => l.split('|')));
 const files = JSON.parse(await fs.readFile(path.join(root, 'scripts/files.json'), 'utf8'));
+await fs.rm(OUT, { recursive: true, force: true }); // rebuild from originals so removed images disappear
 
 const MAX = 1600, SMALL = 480;
 const manifest = {};

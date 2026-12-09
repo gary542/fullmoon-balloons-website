@@ -8,7 +8,7 @@ A new static website for **Full Moon Balloons** (bespoke balloon arrangements, G
 
 - Plain HTML, one CSS file and one small vanilla JS file (mobile menu, gallery lightbox, enquiry form). No runtime framework, no tracking, no cookies, no third-party requests.
 - A ~300-line Node build script (`scripts/build.mjs`) renders the pages from `scripts/content.mjs` into `public/`.
-- Images: every photo from the old site is kept untouched in `originals/`. `scripts/images.mjs` (uses `sharp`) creates web versions in `assets/img/` (JPEG + WebP, 480px WebP for small screens) and `manifest.json` with real width/height and alt text.
+- Images: every photo from the old site is kept untouched in `originals/` (except six Facebook post screenshots and the "Like us on Facebook" badge, removed on 9 Dec 2026 at Gary's request). `scripts/images.mjs` (uses `sharp`) creates web versions in `assets/img/` (JPEG + WebP, 480px WebP for small screens) and `manifest.json` with real width/height and alt text.
 - Fonts are self-hosted (Lobster Two italic and Montserrat, SIL Open Font Licence), the same families the old site used.
 
 ## Pages (URLs unchanged from the WordPress site)
@@ -17,7 +17,7 @@ A new static website for **Full Moon Balloons** (bespoke balloon arrangements, G
 | --- | --- |
 | `/` | Hero, About us, My story, What we create, features, reviews, recent work, contact |
 | `/services/` | Birthdays, Occasion Events, Commercial Events |
-| `/gallery/` | All 93 photos from the old site with a lightbox |
+| `/gallery/` | All 87 product photos from the old site with a lightbox |
 | `/reviews/` | All 35 customer testimonials from the old Reviews page |
 | `/contact-us/` | Initial enquiry form (opens the visitor's email app), email, phone, address |
 | `/privacy-policy/` | The client's existing privacy policy, as published |
@@ -72,6 +72,7 @@ WordPress attachment pages (e.g. `/file-…/`, `/wp-…/`) fall through to the 4
 ## Content notes
 
 - All wording, reviews and contact details come from the old site; only spelling (UK English) and typos were tidied. Nothing was invented: no prices, stats or new reviews.
-- Not carried over: the two sample testimonials on the old Gallery page ("Emma T." and "Tom D.") used the theme's placeholder avatar image and look like template filler, so they were left out. The "Like us on Facebook" badge image is kept in `originals/` but replaced on the page by proper Instagram/Facebook links.
+- Not carried over: the two sample testimonials on the old Gallery page ("Emma T." and "Tom D.") used the theme's placeholder avatar image and look like template filler, so they were left out.
+- Social-media screenshots removed (9 Dec 2026): six Facebook post screenshots showing the post header, captions and Like/Comment/Share bars, plus the "Like us on Facebook" badge image. The Instagram and Facebook buttons in the footer and on the Contact page are kept and link to https://www.instagram.com/fullmoon.balloons/ and https://www.facebook.com/fullmoonballoons.
 - The privacy policy is the client's own text. It still mentions comments, cookies, analytics and `privacy@fullmoonballoons.com`, none of which apply to the new site (no comments, cookies or analytics). The client should review and update it.
 - The old contact form posted to WordPress. The new form opens the visitor's email app with the enquiry filled in, addressed to `fullmoonballoons@hotmail.com`. A server-side form (e.g. a small PHP mailer on Hostinger) can be added later if wanted.

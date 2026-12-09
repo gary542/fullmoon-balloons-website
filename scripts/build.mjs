@@ -26,7 +26,7 @@ function pic(key, { alt, sizes = '(min-width: 900px) 50vw, 100vw', eager = false
   return `<picture${cls ? ` class="${cls}"` : ''}><source type="image/webp" srcset="${srcset}" sizes="${sizes}"><img src="/assets/img/${key}.jpg" width="${m.w}" height="${m.h}" alt="${esc(a)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async"></picture>`;
 }
 const NON_PHOTOS = new Set(['2024/05/1000014711', '2024/05/cropped-cropped-cropped-1000014711', '2024/05/1537fedb-98c6-4268-9ace-5153676961ff',
-  '2024/06/wp-17176635576835932111577099277731', '2024/10/wp-17290718015524894605383879263771']);
+  '2024/06/wp-17176635576835932111577099277731']);
 
 // ---------- layout ----------
 const nav = [['/', 'Home'], ['/services/', 'Services'], ['/gallery/', 'Gallery'], ['/reviews/', 'Reviews'], ['/contact-us/', 'Contact Us']];
