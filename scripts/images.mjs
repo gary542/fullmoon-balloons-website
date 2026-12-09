@@ -12,7 +12,7 @@ const alts = Object.fromEntries((await fs.readFile(path.join(root, 'scripts/alts
   .trim().split('\n').map((l) => l.split('|')));
 const files = JSON.parse(await fs.readFile(path.join(root, 'scripts/files.json'), 'utf8'));
 
-const MAX = 1600, SMALL = 640;
+const MAX = 1600, SMALL = 480;
 const manifest = {};
 await fs.mkdir(OUT, { recursive: true });
 

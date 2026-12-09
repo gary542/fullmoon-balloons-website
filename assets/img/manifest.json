@@ -3,14 +3,20 @@
   "original": "originals/2024_05_1000014711.jpg",
   "w": 720,
   "h": 722,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 481
+  },
   "alt": "Full Moon Balloons logo"
  },
  "2024/05/1537fedb-98c6-4268-9ace-5153676961ff": {
   "original": "originals/2024_05_1537fedb-98c6-4268-9ace-5153676961ff.jpg",
   "w": 703,
   "h": 384,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 262
+  },
   "alt": "Full Moon Balloons banner: event planner, decorator, balloons and prop hire"
  },
  "2024/05/cropped-cropped-cropped-1000014711": {
@@ -24,203 +30,290 @@
   "original": "originals/2024_05_fb_img_1716459764174-1.jpg",
   "w": 720,
   "h": 960,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 640
+  },
   "alt": "Fifth birthday balloon garland and backdrop in a conservatory with wrapped gift boxes"
  },
  "2024/05/fb_img_1716462022668": {
   "original": "originals/2024_05_fb_img_1716462022668.jpg",
   "w": 720,
   "h": 720,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 480
+  },
   "alt": "Pink and blue number 2 and 4 balloon stacks with cartoon dog character balloons"
  },
  "2024/05/fb_img_1716462430050-1": {
   "original": "originals/2024_05_fb_img_1716462430050-1.jpg",
   "w": 720,
   "h": 960,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 640
+  },
   "alt": "Champagne and gold balloon centrepieces on tables in a wedding marquee"
  },
  "2024/05/fb_img_1716823148443": {
   "original": "originals/2024_05_fb_img_1716823148443.jpg",
   "w": 720,
   "h": 960,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 640
+  },
   "alt": "Personalised gold-lettered happy birthday bubble balloon"
  },
  "2024/05/fb_img_1716823236016": {
   "original": "originals/2024_05_fb_img_1716823236016.jpg",
   "w": 720,
   "h": 720,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 480
+  },
   "alt": "Number 30 balloon stacks in cream with colourful balloon bases"
  },
  "2024/05/fb_img_1716823244547": {
   "original": "originals/2024_05_fb_img_1716823244547.jpg",
   "w": 720,
   "h": 960,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 640
+  },
   "alt": "Clear bubble balloon with black number 50 lettering"
  },
  "2024/05/fb_img_1716823319335": {
   "original": "originals/2024_05_fb_img_1716823319335.jpg",
   "w": 720,
   "h": 960,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 640
+  },
   "alt": "Rose gold balloon in a fresh flower bouquet"
  },
  "2024/05/fb_img_1716823329139": {
   "original": "originals/2024_05_fb_img_1716823329139.jpg",
   "w": 720,
   "h": 720,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 480
+  },
   "alt": "Personalised cream number 3 balloon stack with a colourful base"
  },
  "2024/05/fb_img_1716823371610": {
   "original": "originals/2024_05_fb_img_1716823371610.jpg",
   "w": 720,
   "h": 960,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 640
+  },
   "alt": "Personalised Happy First Birthday bubble balloon with red lettering"
  },
  "2024/05/fb_img_1716823518764": {
   "original": "originals/2024_05_fb_img_1716823518764.jpg",
   "w": 720,
   "h": 720,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 480
+  },
   "alt": "Personalised cream number 2 balloon stack with a red, white and blue base"
  },
  "2024/05/fb_img_1716823567727": {
   "original": "originals/2024_05_fb_img_1716823567727.jpg",
   "w": 720,
   "h": 960,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 640
+  },
   "alt": "Black, white and green balloon bouquets at a commercial event"
  },
  "2024/05/fb_img_1716823620235": {
   "original": "originals/2024_05_fb_img_1716823620235.jpg",
   "w": 720,
   "h": 720,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 480
+  },
   "alt": "Pink number 1 balloon stack with cartoon character balloons"
  },
  "2024/05/fb_img_1716823629860": {
   "original": "originals/2024_05_fb_img_1716823629860.jpg",
   "w": 720,
   "h": 720,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 480
+  },
   "alt": "Personalised purple birthday balloon in a rose bouquet"
  },
  "2024/05/fb_img_1716823641272": {
   "original": "originals/2024_05_fb_img_1716823641272.jpg",
   "w": 720,
   "h": 960,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 640
+  },
   "alt": "Personalised welcome to the world baby balloon in a blue and white flower bouquet"
  },
  "2024/05/fb_img_1716823646837": {
   "original": "originals/2024_05_fb_img_1716823646837.jpg",
   "w": 720,
   "h": 960,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 640
+  },
   "alt": "Personalised anniversary balloon in a red and pink flower bouquet"
  },
  "2024/05/fb_img_1716823666035": {
   "original": "originals/2024_05_fb_img_1716823666035.jpg",
   "w": 720,
   "h": 960,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 640
+  },
   "alt": "Personalised happy birthday balloon in a peach and pink flower bouquet"
  },
  "2024/05/fb_img_1716823735901": {
   "original": "originals/2024_05_fb_img_1716823735901.jpg",
   "w": 720,
   "h": 960,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 640
+  },
   "alt": "Happy First Mother's Day balloon bouquet"
  },
  "2024/05/fb_img_1716823969371": {
   "original": "originals/2024_05_fb_img_1716823969371.jpg",
   "w": 720,
   "h": 960,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 640
+  },
   "alt": "Large light-up number 21 framed by a white and silver balloon garland"
  },
  "2024/05/fb_img_1716824005829": {
   "original": "originals/2024_05_fb_img_1716824005829.jpg",
   "w": 720,
   "h": 960,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 640
+  },
   "alt": "Happy birthday heart and bubble balloons with a tassel garland"
  },
  "2024/05/fb_img_1716824036870": {
   "original": "originals/2024_05_fb_img_1716824036870.jpg",
   "w": 720,
   "h": 955,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 637
+  },
   "alt": "Baby shower balloon garland in pink and white with a welcome sign"
  },
  "2024/05/fb_img_1716824210949": {
   "original": "originals/2024_05_fb_img_1716824210949.jpg",
   "w": 720,
   "h": 720,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 480
+  },
   "alt": "Dalmatian-themed number 3 balloon stack"
  },
  "2024/05/fb_img_1716824250961": {
   "original": "originals/2024_05_fb_img_1716824250961.jpg",
   "w": 720,
   "h": 960,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 640
+  },
   "alt": "Personalised number 2 birthday display in pastel balloons and flowers"
  },
  "2024/05/fb_img_1716824296047": {
   "original": "originals/2024_05_fb_img_1716824296047.jpg",
   "w": 720,
   "h": 960,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 640
+  },
   "alt": "Rows of red and gold reindeer balloon gifts ready for collection"
  },
  "2024/05/fb_img_1716824389203": {
   "original": "originals/2024_05_fb_img_1716824389203.jpg",
   "w": 720,
   "h": 960,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 640
+  },
   "alt": "Character balloon bouquets with lime green and white balloons"
  },
  "2024/05/fb_img_1716824397999": {
   "original": "originals/2024_05_fb_img_1716824397999.jpg",
   "w": 720,
   "h": 960,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 640
+  },
   "alt": "Will you be my bridesmaid bubble balloon in a lilac flower bouquet"
  },
  "2024/05/fb_img_1716824407655": {
   "original": "originals/2024_05_fb_img_1716824407655.jpg",
   "w": 720,
   "h": 720,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 480
+  },
   "alt": "Number 21 balloon stacks in cream and gold"
  },
  "2024/05/fb_img_1716824556597": {
   "original": "originals/2024_05_fb_img_1716824556597.jpg",
   "w": 720,
   "h": 720,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 480
+  },
   "alt": "Black number 13 balloon stack with orange and blue character balloons"
  },
  "2024/05/fb_img_1716824634400": {
   "original": "originals/2024_05_fb_img_1716824634400.jpg",
   "w": 720,
   "h": 960,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 640
+  },
   "alt": "Pink and white balloon arch with a backdrop and plinths"
  },
  "2024/05/fb_img_1716824798102": {
   "original": "originals/2024_05_fb_img_1716824798102.jpg",
   "w": 720,
   "h": 960,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 640
+  },
   "alt": "Light-up BTG letters with red, white and blue balloons at a corporate event"
  },
  "2024/06/wp-17176635576835932111577099277731": {
@@ -228,8 +321,8 @@
   "w": 1238,
   "h": 396,
   "small": {
-   "w": 640,
-   "h": 205
+   "w": 480,
+   "h": 154
   },
   "alt": "Full Moon Balloons banner"
  },
@@ -237,21 +330,30 @@
   "original": "originals/2024_06_wp-17180962844383761824875722981994.jpg",
   "w": 720,
   "h": 740,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 493
+  },
   "alt": "Pink balloon garland with giraffe and floral party backdrop"
  },
  "2024/06/wp-17180962844666995363443194498229": {
   "original": "originals/2024_06_wp-17180962844666995363443194498229.jpg",
   "w": 720,
   "h": 774,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 516
+  },
   "alt": "Blue and white balloon garland at an indoor venue"
  },
  "2024/06/wp-17180962846264527589419817921179": {
   "original": "originals/2024_06_wp-17180962846264527589419817921179.jpg",
   "w": 720,
   "h": 720,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 480
+  },
   "alt": "Jungle-themed birthday balloon garland with a giraffe and personalised sign"
  },
  "2024/06/wp-17181833289349199372026763432598": {
@@ -259,8 +361,8 @@
   "w": 879,
   "h": 1163,
   "small": {
-   "w": 640,
-   "h": 847
+   "w": 480,
+   "h": 635
   },
   "alt": "Light-up KDR letters with grey, white and orange balloons"
  },
@@ -269,8 +371,8 @@
   "w": 1600,
   "h": 1815,
   "small": {
-   "w": 640,
-   "h": 726
+   "w": 480,
+   "h": 545
   },
   "alt": "Full Moon Balloons studio shelves stocked with balloon supplies"
  },
@@ -279,8 +381,8 @@
   "w": 1600,
   "h": 1942,
   "small": {
-   "w": 640,
-   "h": 777
+   "w": 480,
+   "h": 583
   },
   "alt": "Studio workspace with colourful ribbon and tissue supplies"
  },
@@ -288,329 +390,470 @@
   "original": "originals/2024_07_wp-17200077920131562050277861699537.jpg",
   "w": 720,
   "h": 720,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 480
+  },
   "alt": "Personalised 90th birthday bubble balloon with a bird and forest design"
  },
  "2024/07/wp-17200077920497983600562625894872": {
   "original": "originals/2024_07_wp-17200077920497983600562625894872.jpg",
   "w": 720,
   "h": 720,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 480
+  },
   "alt": "Personalised Happy 90th Birthday Grandad bubble balloon"
  },
  "2024/07/wp-17200077920834406730195817476341": {
   "original": "originals/2024_07_wp-17200077920834406730195817476341.jpg",
   "w": 720,
   "h": 790,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 527
+  },
   "alt": "Blue and white balloon wall at an outdoor marquee event"
  },
  "2024/07/wp-17200077921226740396645020823411": {
   "original": "originals/2024_07_wp-17200077921226740396645020823411.jpg",
   "w": 720,
   "h": 791,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 527
+  },
   "alt": "Blue, white and cream balloon garland with a sailcloth tent"
  },
  "2024/07/wp-1720007792158369687147894814585": {
   "original": "originals/2024_07_wp-1720007792158369687147894814585.jpg",
   "w": 720,
   "h": 720,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 480
+  },
   "alt": "Light-up number 16 with a pink and silver balloon garland"
  },
  "2024/07/wp-17200077921914836050018727387388": {
   "original": "originals/2024_07_wp-17200077921914836050018727387388.jpg",
   "w": 720,
   "h": 650,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 433
+  },
   "alt": "Grey, yellow and white balloon arch with a first birthday photo board"
  },
  "2024/07/wp-17200077922564849239350725664417": {
   "original": "originals/2024_07_wp-17200077922564849239350725664417.jpg",
   "w": 720,
   "h": 720,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 480
+  },
   "alt": "Pink and white balloon garland with a personalised sign outdoors"
  },
  "2024/07/wp-17200077923328027833667593790517": {
   "original": "originals/2024_07_wp-17200077923328027833667593790517.jpg",
   "w": 720,
   "h": 960,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 640
+  },
   "alt": "Light-up KDR letters with grey and orange balloon garland at a function room"
  },
  "2024/07/wp-17200077923716617791721961261236": {
   "original": "originals/2024_07_wp-17200077923716617791721961261236.jpg",
   "w": 720,
   "h": 960,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 640
+  },
   "alt": "Branded backdrop with balloon columns at a corporate event"
  },
  "2024/07/wp-17200077924105088392943420639662": {
   "original": "originals/2024_07_wp-17200077924105088392943420639662.jpg",
   "w": 720,
   "h": 960,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 640
+  },
   "alt": "Personalised KDR Resin Systems bubble balloon at a corporate dinner"
  },
  "2024/07/wp-17200077924511008860746498612698": {
   "original": "originals/2024_07_wp-17200077924511008860746498612698.jpg",
   "w": 720,
   "h": 960,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 640
+  },
   "alt": "Orange, grey and white balloon cluster with an easel sign"
  },
  "2024/07/wp-17200077925346649883418373423632": {
   "original": "originals/2024_07_wp-17200077925346649883418373423632.jpg",
   "w": 720,
   "h": 960,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 640
+  },
   "alt": "Navy, grey and orange balloon garland over a building entrance"
  },
  "2024/07/wp-1720007792579991844655973561305": {
   "original": "originals/2024_07_wp-1720007792579991844655973561305.jpg",
   "w": 720,
   "h": 777,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 518
+  },
   "alt": "Sage green, white and gold balloon garland with a backdrop and plinth"
  },
  "2024/07/wp-1720007792614417995693863247656": {
   "original": "originals/2024_07_wp-1720007792614417995693863247656.jpg",
   "w": 720,
   "h": 720,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 480
+  },
   "alt": "Yellow balloon with a best teacher gift tag"
  },
  "2024/07/wp-17200077926456174113223488165460": {
   "original": "originals/2024_07_wp-17200077926456174113223488165460.jpg",
   "w": 720,
   "h": 720,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 480
+  },
   "alt": "Personalised thank you balloon in a yellow and orange flower bouquet"
  },
  "2024/07/wp-17200077926792136009618784122474": {
   "original": "originals/2024_07_wp-17200077926792136009618784122474.jpg",
   "w": 720,
   "h": 960,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 640
+  },
   "alt": "Personalised congratulations bubble balloon with gold lettering"
  },
  "2024/09/wp-17254390343899131476197669946866": {
   "original": "originals/2024_09_wp-17254390343899131476197669946866.jpg",
   "w": 720,
   "h": 720,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 480
+  },
   "alt": "Number 5 balloon stack with turtle hero character balloons"
  },
  "2024/09/wp-17254390344494595657460816483079": {
   "original": "originals/2024_09_wp-17254390344494595657460816483079.jpg",
   "w": 720,
   "h": 720,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 480
+  },
   "alt": "Red number 4 balloon stack with superhero balloons"
  },
  "2024/09/wp-17254390344948725558611888378546": {
   "original": "originals/2024_09_wp-17254390344948725558611888378546.jpg",
   "w": 720,
   "h": 720,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 480
+  },
   "alt": "Red number 3 balloon stack with spider superhero balloons"
  },
  "2024/09/wp-17254390345397266341535013469113": {
   "original": "originals/2024_09_wp-17254390345397266341535013469113.jpg",
   "w": 675,
   "h": 900,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 640
+  },
   "alt": "Personalised pink balloon in a pink rose bouquet"
  },
  "2024/09/wp-17254390345828378967329155537990": {
   "original": "originals/2024_09_wp-17254390345828378967329155537990.jpg",
   "w": 720,
   "h": 720,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 480
+  },
   "alt": "Pink number 16 balloon stack with doughnut balloons"
  },
  "2024/09/wp-17254390346259058565014296929459": {
   "original": "originals/2024_09_wp-17254390346259058565014296929459.jpg",
   "w": 720,
   "h": 720,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 480
+  },
   "alt": "Personalised number 1 balloon stack in cream, pink and gold"
  },
  "2024/09/wp-17254390346646108121918419847691": {
   "original": "originals/2024_09_wp-17254390346646108121918419847691.jpg",
   "w": 675,
   "h": 900,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 640
+  },
   "alt": "Personalised happy birthday bubble balloon filled with colourful balloons and butterflies"
  },
  "2024/09/wp-17254390347031147493016467959832": {
   "original": "originals/2024_09_wp-17254390347031147493016467959832.jpg",
   "w": 675,
   "h": 900,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 640
+  },
   "alt": "Personalised celebration balloon in a yellow flower bouquet"
  },
  "2024/09/wp-1725439034747412090067567743050": {
   "original": "originals/2024_09_wp-1725439034747412090067567743050.jpg",
   "w": 720,
   "h": 720,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 480
+  },
   "alt": "Personalised cream number 1 balloon stack with a floral base"
  },
  "2024/09/wp-17254390347872919727888540837402": {
   "original": "originals/2024_09_wp-17254390347872919727888540837402.jpg",
   "w": 720,
   "h": 720,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 480
+  },
   "alt": "Pastel number 1 balloon stack with a soft pink base"
  },
  "2024/09/wp-17254390348255160012184926999210": {
   "original": "originals/2024_09_wp-17254390348255160012184926999210.jpg",
   "w": 720,
   "h": 720,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 480
+  },
   "alt": "Cream number 15 balloon stack with a white and gold base"
  },
  "2024/09/wp-17254390348608230419484712767915": {
   "original": "originals/2024_09_wp-17254390348608230419484712767915.jpg",
   "w": 675,
   "h": 900,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 640
+  },
   "alt": "Personalised Venice travel surprise bubble balloon"
  },
  "2024/09/wp-17254390349012902689435285131154": {
   "original": "originals/2024_09_wp-17254390349012902689435285131154.jpg",
   "w": 720,
   "h": 720,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 480
+  },
   "alt": "Colourful balloon column with bunting and a sign in a garden"
  },
  "2024/09/wp-17254390349575486273047945291401": {
   "original": "originals/2024_09_wp-17254390349575486273047945291401.jpg",
   "w": 720,
   "h": 720,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 480
+  },
   "alt": "Number 21 balloon stack in cream, blue and orange with a personalised base"
  },
  "2024/09/wp-17254390350005008440534416749410": {
   "original": "originals/2024_09_wp-17254390350005008440534416749410.jpg",
   "w": 675,
   "h": 900,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 640
+  },
   "alt": "Personalised Happy 17th Birthday bubble balloon with a red gift box"
  },
  "2024/09/wp-17254390350414996289761568076100": {
   "original": "originals/2024_09_wp-17254390350414996289761568076100.jpg",
   "w": 720,
   "h": 960,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 640
+  },
   "alt": "Christmas elf gift hamper with toys and treats"
  },
  "2024/09/wp-17254390350967120870520114883000": {
   "original": "originals/2024_09_wp-17254390350967120870520114883000.jpg",
   "w": 720,
   "h": 806,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 537
+  },
   "alt": "Official elf delivery letter from Santa with a red gift wrap"
  },
  "2024/09/wp-17254390351494470715669884528667": {
   "original": "originals/2024_09_wp-17254390351494470715669884528667.jpg",
   "w": 720,
   "h": 960,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 640
+  },
   "alt": "Personalised Christmas elf letters"
  },
  "2024/09/wp-17254390351925770155164753112915": {
   "original": "originals/2024_09_wp-17254390351925770155164753112915.jpg",
   "w": 720,
   "h": 960,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 640
+  },
   "alt": "Personalised elf delivery bubble balloon on a red gift box"
  },
  "2024/09/wp-17254390352357236413344339693114": {
   "original": "originals/2024_09_wp-17254390352357236413344339693114.jpg",
   "w": 720,
   "h": 960,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 640
+  },
   "alt": "Personalised Express Elf Delivery red balloon"
  },
  "2024/09/wp-17254390352798963222391436858708": {
   "original": "originals/2024_09_wp-17254390352798963222391436858708.jpg",
   "w": 720,
   "h": 720,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 480
+  },
   "alt": "Red Express Elf Delivery balloon on a gift box with an elf"
  },
  "2024/09/wp-17254390353191590841899411237291": {
   "original": "originals/2024_09_wp-17254390353191590841899411237291.jpg",
   "w": 720,
   "h": 720,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 480
+  },
   "alt": "Christmas elf gift box with a Santa balloon and personalised bubble balloon"
  },
  "2024/09/wp-17254390353571359624007076817679": {
   "original": "originals/2024_09_wp-17254390353571359624007076817679.jpg",
   "w": 720,
   "h": 960,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 640
+  },
   "alt": "Elf surprise gift box with a guess who's back card"
  },
  "2024/09/wp-17254390354094187002510280186371": {
   "original": "originals/2024_09_wp-17254390354094187002510280186371.jpg",
   "w": 720,
   "h": 960,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 640
+  },
   "alt": "Elf delivery gift box with green and pink balloons"
  },
  "2024/09/wp-1725439035454181684600003971663": {
   "original": "originals/2024_09_wp-1725439035454181684600003971663.jpg",
   "w": 720,
   "h": 720,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 480
+  },
   "alt": "Reindeer balloon gift on a white plinth"
  },
  "2024/09/wp-17254390354934759745831013062356": {
   "original": "originals/2024_09_wp-17254390354934759745831013062356.jpg",
   "w": 720,
   "h": 720,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 480
+  },
   "alt": "Gold star Elf Surveillance balloon with a personalised note"
  },
  "2024/09/wp-1725439035532224507503495920113": {
   "original": "originals/2024_09_wp-1725439035532224507503495920113.jpg",
   "w": 720,
   "h": 720,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 480
+  },
   "alt": "Gold star Elf Surveillance balloon in the studio"
  },
  "2024/09/wp-17254390355693321352553235753838": {
   "original": "originals/2024_09_wp-17254390355693321352553235753838.jpg",
   "w": 720,
   "h": 720,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 480
+  },
   "alt": "Christmas balloon gift display with stars, reindeer and elf boxes"
  },
  "2024/09/wp-17254390356121590289446740979370": {
   "original": "originals/2024_09_wp-17254390356121590289446740979370.jpg",
   "w": 720,
   "h": 770,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 513
+  },
   "alt": "Wedding backdrop with flowers, cream balloons and a personalised arch"
  },
  "2024/09/wp-1725439035660315716930646411279": {
   "original": "originals/2024_09_wp-1725439035660315716930646411279.jpg",
   "w": 720,
   "h": 720,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 480
+  },
   "alt": "Pastel balloon arch with a sweet-themed birthday backdrop"
  },
  "2024/10/wp-1729071480414701824132962869738": {
   "original": "originals/2024_10_wp-1729071480414701824132962869738.jpg",
   "w": 720,
   "h": 1039,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 693
+  },
   "alt": "Facebook post: Wave of Light 2024 remembrance balloons"
  },
  "2024/10/wp-17290718015524894605383879263771": {
@@ -624,77 +867,110 @@
   "original": "originals/2024_11_wp-17310664829246182860887751543719.jpg",
   "w": 720,
   "h": 1139,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 759
+  },
   "alt": "Facebook post: pink number balloon stack with dinosaurs and rainbows"
  },
  "2024/11/wp-17310664829666011626104872087456": {
   "original": "originals/2024_11_wp-17310664829666011626104872087456.jpg",
   "w": 720,
   "h": 1140,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 760
+  },
   "alt": "Facebook post: blue number balloon stack with favourite characters"
  },
  "2024/11/wp-17310664830093741949557156572746": {
   "original": "originals/2024_11_wp-17310664830093741949557156572746.jpg",
   "w": 720,
   "h": 1091,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 727
+  },
   "alt": "Facebook post: lilac number 5 balloon stack"
  },
  "2024/11/wp-1731066483199574003907166131148": {
   "original": "originals/2024_11_wp-1731066483199574003907166131148.jpg",
   "w": 720,
   "h": 1107,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 738
+  },
   "alt": "Facebook post: number 10 balloon display with horse balloons"
  },
  "2024/11/wp-17319279181671455407180588709849": {
   "original": "originals/2024_11_wp-17319279181671455407180588709849.jpg",
   "w": 720,
   "h": 960,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 640
+  },
   "alt": "Sage green balloon in a white and green flower bouquet"
  },
  "2024/11/wp-17319279183187918963461078857586": {
   "original": "originals/2024_11_wp-17319279183187918963461078857586.jpg",
   "w": 720,
   "h": 720,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 480
+  },
   "alt": "Personalised cream number 1 balloon stack with pink and green base"
  },
  "2024/11/wp-17319279183914258811979589561049": {
   "original": "originals/2024_11_wp-17319279183914258811979589561049.jpg",
   "w": 720,
   "h": 737,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 491
+  },
   "alt": "Number 10 balloon display with golden and brown horse balloons"
  },
  "2024/11/wp-17319279184296577177525639677515": {
   "original": "originals/2024_11_wp-17319279184296577177525639677515.jpg",
   "w": 720,
   "h": 958,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 639
+  },
   "alt": "Autumn-toned balloon tree with a personalised sign"
  },
  "2024/11/wp-17319279185343657363717745515680": {
   "original": "originals/2024_11_wp-17319279185343657363717745515680.jpg",
   "w": 720,
   "h": 720,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 480
+  },
   "alt": "Blue number 3 balloon stack with pyjama hero character balloons"
  },
  "2024/11/wp-17319279185866222515227034536566": {
   "original": "originals/2024_11_wp-17319279185866222515227034536566.jpg",
   "w": 720,
   "h": 720,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 480
+  },
   "alt": "Pink number 2 balloon stack with unicorn balloons"
  },
  "2024/11/wp-17319279743232215600813079712733": {
   "original": "originals/2024_11_wp-17319279743232215600813079712733.jpg",
   "w": 720,
   "h": 1201,
-  "small": null,
+  "small": {
+   "w": 480,
+   "h": 801
+  },
   "alt": "Facebook post: guess who's back elf delivery collage"
  },
  "logo-white": {

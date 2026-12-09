@@ -22,7 +22,7 @@ function pic(key, { alt, sizes = '(min-width: 900px) 50vw, 100vw', eager = false
   const m = manifest[key];
   if (!m) throw new Error(`Unknown image ${key}`);
   const a = alt ?? m.alt;
-  const srcset = [m.small && `/assets/img/${key}-640.webp 640w`, `/assets/img/${key}.webp ${m.w}w`].filter(Boolean).join(', ');
+  const srcset = [m.small && `/assets/img/${key}-480.webp 480w`, `/assets/img/${key}.webp ${m.w}w`].filter(Boolean).join(', ');
   return `<picture${cls ? ` class="${cls}"` : ''}><source type="image/webp" srcset="${srcset}" sizes="${sizes}"><img src="/assets/img/${key}.jpg" width="${m.w}" height="${m.h}" alt="${esc(a)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async"></picture>`;
 }
 const NON_PHOTOS = new Set(['2024/05/1000014711', '2024/05/cropped-cropped-cropped-1000014711', '2024/05/1537fedb-98c6-4268-9ace-5153676961ff',
@@ -278,7 +278,7 @@ pages.push({
 <section class="section services">
   <div class="wrap">
     ${C.services.map((s, i) => `<article class="service ${i === 1 ? 'service-feature' : i % 2 ? 'flip' : ''}" id="${s.id}">
-      <div class="service-media">${pic(s.img, { sizes: '(min-width: 900px) 45vw, 100vw' })}</div>
+      <div class="service-media">${pic(s.img, { sizes: '(min-width: 900px) 45vw, 100vw', eager: i === 0 })}</div>
       <div class="service-copy">
         <h2 class="display">${s.title}</h2>
         ${s.text.map((p) => `<p>${esc(p)}</p>`).join('\n        ')}
@@ -331,7 +331,7 @@ pages.push({
 <section class="section reviews">
   <div class="wrap reviews-layout">
     <div class="reviews-media">
-      ${pic('2024/05/fb_img_1716823666035', { alt: 'Bespoke balloon arrangement by Full Moon Balloons', sizes: '(min-width: 900px) 30vw, 100vw' })}
+      ${pic('2024/05/fb_img_1716823666035', { alt: 'Bespoke balloon arrangement by Full Moon Balloons', sizes: '(min-width: 900px) 30vw, 100vw', eager: true })}
       ${pic('2024/06/wp-17180962846264527589419817921179', { alt: 'Birthday balloons by Full Moon Balloons', sizes: '(min-width: 900px) 30vw, 100vw' })}
     </div>
     <div class="reviews-list">
@@ -353,7 +353,7 @@ pages.push({
     <div class="enquiry" id="enquiry">
       <h2 class="display">Start your booking</h2>
       <p>${esc(C.enquiryIntro)}</p>
-      <form class="form" action="mailto:${B.email}" method="post" enctype="text/plain" data-enquiry novalidate>
+      <form class="form" action="#enquiry" data-to="${B.email}" data-enquiry novalidate>
         <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
         <div class="field-row">
           <div class="field"><label for="f-phone">Phone number</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel"></div>

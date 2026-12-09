@@ -65,7 +65,7 @@
       });
       if (bad.length) { err.textContent = `Please add ${bad.join(', ')}.`; err.hidden = false; form.querySelector('[aria-invalid="true"]').focus(); return; }
       err.hidden = true;
-      const to = form.getAttribute('action').replace('mailto:', '');
+      const to = form.dataset.to;
       const subject = `Initial enquiry from ${f.name.value.trim()}`;
       const body = `Name: ${f.name.value.trim()}\nPhone: ${f.phone.value.trim()}\nEmail: ${f.email.value.trim()}\n\n${f.message.value.trim()}`;
       location.href = `mailto:${to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
