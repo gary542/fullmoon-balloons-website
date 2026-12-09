@@ -1,0 +1,5 @@
+{
+  "_README": "GO-LIVE SWITCH. 'indexable': false = development build (noindex meta on every page, X-Robots-Tag header, robots.txt Disallow: /). Set it to true ONLY when fullmoonballoons.uk points at this site, then rebuild and redeploy. See README > Go-live checklist.",
+  "indexable": false,
+  "siteUrl": "https://fullmoonballoons.uk"
+}
