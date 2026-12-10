@@ -65,7 +65,7 @@ function layout({ slug, title, description, body, h1Hidden, extraLd = [], ogImag
 <meta name="description" content="${esc(description)}">
 ${INDEXABLE ? '<meta name="robots" content="index, follow, max-image-preview:large">' : '<!-- DEVELOPMENT BUILD: remove by setting "indexable": true in site.config.json at go-live -->\n<meta name="robots" content="noindex, nofollow">'}
 <link rel="canonical" href="${url}">
-<meta name="theme-color" content="#0a0a0a">
+<meta name="theme-color" content="#565b5d">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_GB">
 <meta property="og:site_name" content="${B.name}">
@@ -417,7 +417,7 @@ for (const p of pages) {
 // assets
 await fs.cp(path.join(root, 'assets'), path.join(OUT, 'assets'), { recursive: true, filter: (s) => !s.endsWith('manifest.json') });
 await fs.copyFile(path.join(root, 'assets/favicon/favicon.ico'), path.join(OUT, 'favicon.ico'));
-await fs.writeFile(path.join(OUT, 'site.webmanifest'), JSON.stringify({ name: B.name, short_name: 'Full Moon', start_url: '/', display: 'standalone', background_color: '#0a0a0a', theme_color: '#0a0a0a',
+await fs.writeFile(path.join(OUT, 'site.webmanifest'), JSON.stringify({ name: B.name, short_name: 'Full Moon', start_url: '/', display: 'standalone', background_color: '#565b5d', theme_color: '#565b5d',
   icons: [{ src: '/assets/favicon/icon-192.png', sizes: '192x192', type: 'image/png' }, { src: '/assets/favicon/icon-512.png', sizes: '512x512', type: 'image/png' }] }, null, 1));
 
 // sitemap with image entries
