@@ -1,10 +1,10 @@
 /* Full Moon Balloons — brand tokens taken from the original site's Elementor kit */
 @font-face { font-family: "Montserrat"; src: url("/assets/fonts/montserrat-var.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
-/* Elegant headings (11 Dec 2026, customer request): Cormorant Garamond italic replaced Lobster Two italic. */
-@font-face { font-family: "Cormorant Garamond"; src: url("/assets/fonts/cormorant-garamond-italic-var.woff2") format("woff2"); font-style: italic; font-weight: 300 700; font-display: swap; }
-/* Script headings (12 Dec 2026, customer request: "a lot more italic", matching a Great Vibes sample).
-   Great Vibes is used for the display headings; the long "My story" passage (.story-quote) stays in Cormorant Garamond italic. */
-@font-face { font-family: "Great Vibes"; src: url("/assets/fonts/great-vibes-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+/* Upright thin headings (12 Dec 2026, customer request: "a version that's not italic with the thin sleeker text").
+   Cormorant Garamond Light upright for the display headings and the "My story" passage. It is a thin, elegant
+   old-style serif that complements the logo's thin, wide-spaced serif capitals. Great Vibes and Cormorant Garamond
+   italic are no longer used; their files stay in assets/fonts so earlier versions can be restored. */
+@font-face { font-family: "Cormorant Garamond"; src: url("/assets/fonts/cormorant-garamond-upright-var.woff2") format("woff2"); font-style: normal; font-weight: 300 700; font-display: swap; }
 
 :root {
   --night: #0a0a0a;      /* kit colour 9c98446 */
@@ -28,7 +28,7 @@
   --radius: 18px;
   --wrap: 1200px;
   --font-body: "Montserrat", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-display: "Great Vibes", "Cormorant Garamond", cursive;
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
   --ease: cubic-bezier(.2,.7,.2,1);
 }
 
@@ -49,8 +49,8 @@ address { font-style: normal; }
 .skip { position: absolute; left: 1rem; top: -100px; z-index: 100; background: var(--paper); color: var(--ink); padding: .6rem 1rem; border-radius: 8px; }
 .skip:focus { top: 1rem; }
 
-/* Script headings are set upright (the script is already slanted) at regular weight, and larger, because scripts read small at the same size. */
-.display { font-family: var(--font-display); font-style: normal; font-weight: 400; letter-spacing: 0; font-size: clamp(3.1rem, 2.1rem + 3.9vw, 5.05rem); line-height: 1.25; }
+/* Upright Cormorant Garamond Light, with a little tracking for a sleek, wide-spaced look like the logo. */
+.display { font-family: var(--font-display); font-style: normal; font-weight: 300; letter-spacing: .02em; font-size: clamp(2.5rem, 1.6rem + 3.2vw, 4.1rem); line-height: 1.12; }
 .center { text-align: center; }
 .eyebrow { text-transform: uppercase; letter-spacing: .22em; font-size: .75rem; font-weight: 600; color: var(--on-grey-silver); margin-bottom: 1.2rem; }
 .lead { font-size: clamp(1.05rem, 1rem + .35vw, 1.25rem); max-width: 40ch; }
@@ -105,7 +105,11 @@ address { font-style: normal; }
 /* Hero */
 .hero { position: relative; overflow: hidden; background: radial-gradient(120% 80% at 10% 110%, var(--grey-fade-light) 0%, var(--grey-fade-deep) 55%); color: var(--paper); padding: clamp(3.5rem, 7vw, 6.5rem) 0 clamp(4rem, 8vw, 7rem); }
 .hero-grid { position: relative; display: grid; grid-template-columns: 1.05fr .95fr; gap: clamp(2rem, 5vw, 5rem); align-items: center; }
-.hero-title { font-size: clamp(3rem, 1.85rem + 4.15vw, 5.3rem); max-width: none; margin-bottom: .45em; }
+/* Hero title sized so it wraps into balanced lines (no single-word lines) from 900px up, where the text sits in a narrow column. */
+.hero-title { font-size: clamp(2.5rem, 1.7rem + 2.9vw, 4.15rem); line-height: 1.1; max-width: none; margin-bottom: .45em; }
+@media (min-width: 900px) {
+  .hero-title { font-size: clamp(3rem, 0.2rem + 4.9vw, 4.15rem); }
+}
 .hero .lead { color: var(--on-grey-muted); }
 .hero-visual { position: relative; justify-self: center; width: min(100%, 520px); }
 .moon { border-radius: 50%; overflow: hidden; aspect-ratio: 1; box-shadow: 0 0 0 1px rgba(249,251,252,.12), 0 0 0 14px rgba(166,175,179,.07), 0 0 120px 10px rgba(166,175,179,.32); }
@@ -126,7 +130,7 @@ address { font-style: normal; }
 /* Page hero */
 .page-hero { position: relative; overflow: hidden; background: var(--fade-grey); color: var(--paper); padding: clamp(3.5rem, 7vw, 5.5rem) 0 clamp(3rem, 6vw, 4.5rem); }
 .page-hero .wrap { position: relative; }
-.page-hero .display { font-size: clamp(3.6rem, 2.3rem + 4.55vw, 6rem); margin-bottom: .3em; }
+.page-hero .display { font-size: clamp(3rem, 1.9rem + 3.8vw, 5rem); margin-bottom: .3em; }
 .page-hero .lead { color: var(--on-grey-muted); max-width: 60ch; }
 .page-hero .moon-glow { right: -320px; top: -420px; }
 .nf { min-height: 60vh; display: grid; align-items: center; }
@@ -151,7 +155,7 @@ address { font-style: normal; }
 .story-images picture { border-radius: 999px 999px var(--radius) var(--radius); overflow: hidden; aspect-ratio: 3/4; }
 .story-images picture:last-child { margin-top: 3.5rem; }
 .story-images img { width: 100%; height: 100%; object-fit: cover; }
-.story-quote { font-family: "Cormorant Garamond", Georgia, serif; font-style: italic; font-weight: 600; font-size: clamp(1.6rem, 1.25rem + 1.15vw, 2.15rem); line-height: 1.4; color: var(--ink); }
+.story-quote { font-family: var(--font-display); font-style: normal; font-weight: 400; letter-spacing: .01em; font-size: clamp(1.6rem, 1.25rem + 1.15vw, 2.15rem); line-height: 1.45; color: var(--ink); }
 .sig { font-weight: 600; letter-spacing: .14em; text-transform: uppercase; font-size: .78rem; }
 
 .create-grid { display: grid; grid-template-columns: 1.35fr 1fr; grid-template-rows: auto auto; gap: 1.2rem; margin-top: 2.5rem; }
@@ -161,19 +165,19 @@ address { font-style: normal; }
 .tile:hover img { transform: scale(1.04); }
 .tile::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 40%, rgba(1,7,8,.82)); z-index: 0; }
 .tile-label { position: absolute; left: 1.4rem; right: 1.4rem; bottom: 1.3rem; z-index: 1; display: grid; gap: .2rem; }
-.tile-label strong { font-family: var(--font-display); font-style: normal; font-weight: 400; font-size: 2.85rem; line-height: 1.3; }
+.tile-label strong { font-family: var(--font-display); font-style: normal; font-weight: 300; letter-spacing: .02em; font-size: 2.3rem; line-height: 1.15; }
 .tile-label span { font-size: .92rem; color: #e9ecee; }
 .tile:hover { color: #fff; }
 .tile-wide { grid-row: span 2; min-height: 560px; }
 .tile-text { grid-column: 1 / -1; display: grid; grid-template-columns: auto 1fr auto 1fr; gap: .4rem 1.8rem; padding: 2rem 0 0; border-top: 1px solid var(--line); margin-top: 1rem; }
-.tile-text h3 { font-family: var(--font-display); font-style: normal; font-weight: 400; font-size: 2.15rem; margin: 0; }
+.tile-text h3 { font-family: var(--font-display); font-style: normal; font-weight: 300; letter-spacing: .02em; font-size: 1.75rem; margin: 0; }
 .tile-text p { color: var(--muted); margin: 0; font-size: .98rem; }
 
 .features { background: var(--fade-grey); color: var(--paper); }
 .features-row { list-style: none; margin: 0 auto; padding: 2.2rem 0; display: grid; grid-template-columns: repeat(3, 1fr); }
 .features-row li { display: grid; gap: .15rem; padding: .4rem 2rem; border-left: 1px solid rgba(166,175,179,.3); }
 .features-row li:first-child { border-left: 0; padding-left: 0; }
-.features-row strong { font-family: var(--font-display); font-style: normal; font-weight: 400; font-size: 2.65rem; line-height: 1.35; color: var(--on-grey-silver); }
+.features-row strong { font-family: var(--font-display); font-style: normal; font-weight: 300; letter-spacing: .03em; font-size: 2.1rem; line-height: 1.2; color: var(--on-grey-silver); }
 .features-row span { color: var(--on-grey-muted); font-size: .95rem; }
 
 .quote { margin: 0; padding: 1.8rem; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); position: relative; }
@@ -204,8 +208,8 @@ address { font-style: normal; }
 .cta-inner { position: relative; }
 .cta-band p { color: var(--on-grey-muted); max-width: 46ch; margin-inline: auto; }
 .cta-band .actions { justify-content: center; }
-/* CTA band heading only, slightly smaller so it looks finer and less bold (12 Dec 2026, customer request). Other headings keep their size. */
-.cta-band .display { font-size: clamp(2.65rem, 1.8rem + 3.3vw, 4.3rem); }
+/* CTA band heading, kept slightly smaller than the other display headings so it stays proportionate (12 Dec 2026). */
+.cta-band .display { font-size: clamp(2.3rem, 1.5rem + 2.9vw, 3.7rem); line-height: 1.15; }
 .cta-break { display: none; }
 @media (max-width: 480px) {
   .cta-break { display: inline; }
@@ -274,7 +278,7 @@ input[aria-invalid="true"], textarea[aria-invalid="true"] { border-color: var(--
 
 /* Prose */
 .prose { max-width: 75ch; }
-.prose h2 { font-family: var(--font-display); font-style: normal; font-weight: 400; font-size: 3rem; line-height: 1.4; margin-top: 2.2em; }
+.prose h2 { font-family: var(--font-display); font-style: normal; font-weight: 300; letter-spacing: .015em; font-size: 2.3rem; line-height: 1.25; margin-top: 2.2em; }
 .prose h2:first-child { margin-top: 0; }
 .prose h3 { margin-top: 1.6em; }
 .prose p, .prose li { color: #2f3a3e; }
