@@ -204,6 +204,12 @@ address { font-style: normal; }
 .cta-inner { position: relative; }
 .cta-band p { color: var(--on-grey-muted); max-width: 46ch; margin-inline: auto; }
 .cta-band .actions { justify-content: center; }
+/* CTA band heading only, slightly smaller so it looks finer and less bold (12 Dec 2026, customer request). Other headings keep their size. */
+.cta-band .display { font-size: clamp(2.65rem, 1.8rem + 3.3vw, 4.3rem); }
+.cta-break { display: none; }
+@media (max-width: 480px) {
+  .cta-break { display: inline; }
+}
 
 /* Services */
 .service { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 6vw, 5.5rem); align-items: center; padding: clamp(2.5rem, 5vw, 4rem) 0; }

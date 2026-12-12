@@ -149,7 +149,8 @@ const pageHero = (eyebrow, title, intro) => `<section class="page-hero">
   </div>
 </section>`;
 
-const ctaBand = (heading = 'Let’s create something truly special') => `<section class="cta-band">
+// The default CTA heading gets an optional line break after "something", shown only on narrower phones (see .cta-break in site.css).
+const ctaBand = (heading = 'Let’s create something <br class="cta-break" aria-hidden="true">truly special') => `<section class="cta-band">
   <div class="wrap cta-inner">
     <h2 class="display">${heading}</h2>
     <p>Every order is bespoke and tailored to you, with no request too big or small.</p>
