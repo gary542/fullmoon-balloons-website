@@ -9,7 +9,7 @@ A new static website for **Full Moon Balloons** (bespoke balloon arrangements, G
 - Plain HTML, one CSS file and one small vanilla JS file (mobile menu, gallery lightbox, enquiry form). No runtime framework, no tracking, no cookies, no third-party requests.
 - A ~300-line Node build script (`scripts/build.mjs`) renders the pages from `scripts/content.mjs` into `public/`.
 - Images: every photo from the old site is kept untouched in `originals/` (except six Facebook post screenshots and the "Like us on Facebook" badge, removed on 9 Dec 2026 at Gary's request). `scripts/images.mjs` (uses `sharp`) creates web versions in `assets/img/` (JPEG + WebP, 480px WebP for small screens) and `manifest.json` with real width/height and alt text.
-- Fonts are self-hosted (Cormorant Garamond italic for headings and Montserrat for body text, SIL Open Font Licence). The headings were Lobster Two italic, the same family the old site used, until 11 Dec 2026, when the customer asked for a more sophisticated, elegant heading font.
+- Fonts are self-hosted (Great Vibes for the display headings, Cormorant Garamond italic for the "My story" passage, and Montserrat for body text; all SIL Open Font Licence). Heading history: Lobster Two italic, the same family the old site used, until 11 Dec 2026, when the customer asked for a more sophisticated, elegant heading font (Cormorant Garamond italic semi-bold); on 12 Dec 2026 the customer asked for headings that are "a lot more italic", matching a Great Vibes sample, so Great Vibes replaced it for the headings.
 
 ## Pages (URLs unchanged from the WordPress site)
 
