@@ -2,8 +2,12 @@
 @font-face { font-family: "Montserrat"; src: url("/assets/fonts/montserrat-var.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
 /* Upright thin headings (12 Dec 2026, customer request: "a version that's not italic with the thin sleeker text").
    Cormorant Garamond upright, weight 400 (chosen by the customer on 13 Dec 2026), for the display headings and the "My story" passage. It is a thin, elegant
-   old-style serif that complements the logo's thin, wide-spaced serif capitals. Great Vibes and Cormorant Garamond
-   italic are no longer used; their files stay in assets/fonts so earlier versions can be restored. */
+   old-style serif that complements the logo's thin, wide-spaced serif capitals. Cormorant Garamond italic is no
+   longer used; its file stays in assets/fonts so earlier versions can be restored. */
+/* Homepage hero banner only (13 Dec 2026, customer request: "keep the homepage hero font on the hero banner but
+   change all the others fonts"): the homepage hero title keeps the live Great Vibes script, with the same size and
+   styling as live. Every other heading uses upright Cormorant Garamond 400. */
+@font-face { font-family: "Great Vibes"; src: url("/assets/fonts/great-vibes-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
 @font-face { font-family: "Cormorant Garamond"; src: url("/assets/fonts/cormorant-garamond-upright-var.woff2") format("woff2"); font-style: normal; font-weight: 300 700; font-display: swap; }
 
 :root {
@@ -109,6 +113,11 @@ address { font-style: normal; }
 .hero-title { font-size: clamp(2.5rem, 1.7rem + 2.9vw, 4.15rem); line-height: 1.1; max-width: none; margin-bottom: .45em; }
 @media (min-width: 900px) {
   .hero-title { font-size: clamp(3rem, 0.2rem + 4.9vw, 4.15rem); }
+}
+/* Homepage hero banner title only: live Great Vibes styling and size (same as main ec73dbd). */
+.page-home .hero-title { font-family: "Great Vibes", "Cormorant Garamond", cursive; font-style: normal; font-weight: 400; letter-spacing: 0; font-size: clamp(3rem, 1.85rem + 4.15vw, 5.3rem); line-height: 1.25; }
+@media (min-width: 900px) {
+  .page-home .hero-title { font-size: clamp(3rem, 1.85rem + 4.15vw, 5.3rem); }
 }
 .hero .lead { color: var(--on-grey-muted); }
 .hero-visual { position: relative; justify-self: center; width: min(100%, 520px); }
