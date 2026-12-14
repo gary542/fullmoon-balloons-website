@@ -110,6 +110,12 @@ address { font-style: normal; }
 @media (min-width: 900px) {
   .hero-title { font-size: clamp(3rem, 0.2rem + 4.9vw, 4.15rem); }
 }
+/* Narrow phones (14 Dec 2026): keep "balloon arrangements" together so "balloon" is never alone on a line,
+   and scale the hero title with the screen width so that phrase fits without clipping. 390px and up is unchanged. */
+@media (max-width: 389px) {
+  .hero-title .hero-keep { white-space: nowrap; }
+  .hero-title { font-size: 9.8vw; }
+}
 .hero .lead { color: var(--on-grey-muted); }
 .hero-visual { position: relative; justify-self: center; width: min(100%, 520px); }
 .moon { border-radius: 50%; overflow: hidden; aspect-ratio: 1; box-shadow: 0 0 0 1px rgba(249,251,252,.12), 0 0 0 14px rgba(166,175,179,.07), 0 0 120px 10px rgba(166,175,179,.32); }
