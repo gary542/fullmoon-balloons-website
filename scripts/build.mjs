@@ -85,7 +85,7 @@ ${INDEXABLE ? '<meta name="robots" content="index, follow, max-image-preview:lar
 <link rel="apple-touch-icon" href="/assets/favicon/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/montserrat-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/great-vibes-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/cormorant-garamond-upright-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/site.css?v=${VER}">
 <script src="/assets/js/site.js?v=${VER}" defer></script>
 ${ld.map((o) => `<script type="application/ld+json">${JSON.stringify(o)}</script>`).join('\n')}
@@ -173,7 +173,7 @@ pages.push({
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <p class="eyebrow">${esc(B.strap)}</p>
-      <h1 class="display hero-title">Bespoke, luxury balloon arrangements for all occasions</h1>
+      <h1 class="display hero-title">Bespoke, luxury <span class="hero-keep">balloon arrangements</span> for all occasions</h1>
       <p class="lead">From individual personalised balloons to big commercial events, every order is bespoke and tailored to you.</p>
       <div class="actions">
         <a class="btn btn-primary" href="/contact-us/#enquiry">Book now</a>
