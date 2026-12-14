@@ -110,8 +110,8 @@ address { font-style: normal; }
    and gets lost inside the surrounding text"). The old narrow-phone rule that shrank the title and kept
    "balloon arrangements" on one line is removed, so on narrow phones the title wraps naturally at the larger size. */
 .hero-title { font-size: clamp(3rem, 1.9rem + 3.8vw, 5rem); line-height: 1.12; max-width: none; margin-bottom: .45em; }
-/* Fixed line breaks for the homepage hero title (14 Dec 2026, customer: "Bespoke" on one line, then "luxury balloons"
-   on the second row): Bespoke, / luxury balloons / arrangements / for all occasions at every width. Each line is a
+/* Fixed line breaks for the homepage hero title (14 Dec 2026, customer: "Bespoke" on one line, then "luxury balloon"
+   on the second row): Bespoke, / luxury balloon / arrangements / for all occasions at every width. Each line is a
    block span with a space before it in the markup, so screen readers still read one heading with normal spaces. */
 .hero-title .hero-line { display: block; }
 .hero-title .hero-keep, .hero-title .hero-last { white-space: nowrap; }
