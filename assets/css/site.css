@@ -105,16 +105,20 @@ address { font-style: normal; }
 /* Hero */
 .hero { position: relative; overflow: hidden; background: radial-gradient(120% 80% at 10% 110%, var(--grey-fade-light) 0%, var(--grey-fade-deep) 55%); color: var(--paper); padding: clamp(3.5rem, 7vw, 6.5rem) 0 clamp(4rem, 8vw, 7rem); }
 .hero-grid { position: relative; display: grid; grid-template-columns: 1.05fr .95fr; gap: clamp(2rem, 5vw, 5rem); align-items: center; }
-/* Hero title sized so it wraps into balanced lines (no single-word lines) from 900px up, where the text sits in a narrow column. */
-.hero-title { font-size: clamp(2.5rem, 1.7rem + 2.9vw, 4.15rem); line-height: 1.1; max-width: none; margin-bottom: .45em; }
-@media (min-width: 900px) {
-  .hero-title { font-size: clamp(3rem, 0.2rem + 4.9vw, 4.15rem); }
-}
-/* Narrow phones (14 Dec 2026): keep "balloon arrangements" together so "balloon" is never alone on a line,
-   and scale the hero title with the screen width so that phrase fits without clipping. 390px and up is unchanged. */
-@media (max-width: 389px) {
-  .hero-title .hero-keep { white-space: nowrap; }
-  .hero-title { font-size: 9.8vw; }
+/* Homepage hero title: same size and line-height as the inner-page hero titles (.page-hero .display, which uses
+   .display line-height 1.12) at every width (14 Dec 2026, customer request: the homepage header text "is abit small
+   and gets lost inside the surrounding text"). The old narrow-phone rule that shrank the title and kept
+   "balloon arrangements" on one line is removed, so on narrow phones the title wraps naturally at the larger size. */
+.hero-title { font-size: clamp(3rem, 1.9rem + 3.8vw, 5rem); line-height: 1.12; max-width: none; margin-bottom: .45em; }
+/* Fixed line breaks for the homepage hero title (14 Dec 2026, customer: "Bespoke" on one line, then "luxury balloon"
+   on the second row): Bespoke, / luxury balloon / arrangements / for all occasions at every width. Each line is a
+   block span with a space before it in the markup, so screen readers still read one heading with normal spaces. */
+.hero-title .hero-line { display: block; }
+.hero-title .hero-keep, .hero-title .hero-last { white-space: nowrap; }
+/* Below 347px "for all occasions" (about 306px at 48px) is wider than the text column, so only that last line is
+   allowed to wrap there; the title keeps the inner-page size. */
+@media (max-width: 346px) {
+  .hero-title .hero-last { white-space: normal; }
 }
 .hero .lead { color: var(--on-grey-muted); }
 .hero-visual { position: relative; justify-self: center; width: min(100%, 520px); }
