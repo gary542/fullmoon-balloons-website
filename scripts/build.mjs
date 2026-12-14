@@ -173,7 +173,7 @@ pages.push({
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <p class="eyebrow">${esc(B.strap)}</p>
-      <h1 class="display hero-title">Bespoke, luxury <span class="hero-keep">balloon arrangements</span> for all occasions</h1>
+      <h1 class="display hero-title">Bespoke, luxury balloon arrangements for all occasions</h1>
       <p class="lead">From individual personalised balloons to big commercial events, every order is bespoke and tailored to you.</p>
       <div class="actions">
         <a class="btn btn-primary" href="/contact-us/#enquiry">Book now</a>
